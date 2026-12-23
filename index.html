@@ -59,20 +59,17 @@ button:focus-visible{outline:2px solid var(--a);outline-offset:2px}
 <div id="view"><span>Kéo để xoay mô hình</span></div>
 <section class="info" id="info"></section>
 </div>
+<div class="photos" id="photos"></div>
 <div class="grid" id="grid"></div>
 </div>
 
-<script type="application/json" id="data">{"title":"Giải mã các cuộc cách mạng công nghiệp","intro":"Bốn cuộc cách mạng, sáu câu hỏi giống nhau. Chọn một mốc để xem.","labels":["Thời gian","Quốc gia khởi phát","Phát minh đột phá","Hệ thống sản xuất","Quan hệ kinh tế","Chính trị – Xã hội"],"r":[
-{"c":"#d98a45","name":"Cơ khí hóa","sub":"Hơi nước thay sức người, sức ngựa","ev":["1825","Tuyến đường sắt chạy bằng hơi nước đầu tiên ở Anh"],"f":[["1760 – 1840","Cuối thế kỷ XVIII đến giữa thế kỷ XIX"],["Anh","Cái nôi của công nghiệp hóa"],["Máy hơi nước",["Watt 1769","Máy kéo sợi Jenny","Khung cửi cơ khí"]],["Nhà máy cơ khí","Thủ công chuyển sang máy móc"],["Tư bản tự do cạnh tranh","Anh là công xưởng của thế giới"],["Tư sản và vô sản","Đô thị hóa nhanh, công nhân bị bóc lột nặng"]]},
-{"c":"#f0c12e","name":"Điện khí hóa","sub":"Điện năng và dây chuyền hàng loạt","ev":["1913","Ford đưa dây chuyền lắp ráp vào sản xuất ô tô"],"f":[["1870 – 1914","Cuối thế kỷ XIX đến đầu thế kỷ XX"],["Mỹ, Đức","Cùng Anh và Pháp"],["Điện và động cơ đốt trong",["Bóng đèn Edison","Thép Bessemer","Điện thoại"]],["Dây chuyền hàng loạt","Phân công lao động chuyên môn hóa"],["Tư bản độc quyền","Tư bản tài chính, tập đoàn lớn nổi lên"],["Chủ nghĩa đế quốc","Tranh giành thuộc địa, dẫn tới Thế chiến I"]]},
-{"c":"#45aef0","name":"Tự động hóa","sub":"Máy tính và điện tử số","ev":["1969","ARPANET gửi tin nhắn đầu tiên, tiền thân của Internet"],"f":[["1969 – 2010","Từ giữa thế kỷ XX đến đầu thế kỷ XXI"],["Mỹ","Cùng Nhật và Tây Âu"],["Máy tính và Internet",["Bán dẫn, vi xử lý","Robot công nghiệp","PLC"]],["Tự động hóa","Máy điều khiển máy, sản xuất theo chương trình"],["Toàn cầu hóa","Chuỗi giá trị toàn cầu, kinh tế tri thức"],["Chiến tranh Lạnh","Lao động dịch chuyển sang dịch vụ và tri thức"]]},
-{"c":"#2fd6a5","name":"Số hóa thông minh","sub":"Vật lý, số và sinh học hòa vào nhau","ev":["2022","AI tạo sinh như ChatGPT phổ cập toàn cầu"],"f":[["2011 – nay","Khái niệm Industrie 4.0 ra đời năm 2011"],["Đức","Nơi nêu khái niệm; Mỹ, Trung Quốc cùng dẫn dắt"],["AI, IoT, dữ liệu lớn",["Robot thông minh","In 3D","Điện toán đám mây"]],["Nhà máy thông minh","Hệ thống thực ảo kết nối, tự ra quyết định"],["Kinh tế số","Nền tảng và dữ liệu là tài nguyên mới"],["Cạnh tranh công nghệ","Việc làm thay đổi, đạo đức AI thành vấn đề lớn"]]}]}</script>
+<script type="application/json" id="data">{"title":"Giải mã các cuộc cách mạng công nghiệp","intro":"Bốn cuộc cách mạng, sáu câu hỏi giống nhau. Chọn một mốc để xem.","labels":["Thời gian","Quốc gia khởi phát","Phát minh đột phá","Hệ thống sản xuất","Quan hệ kinh tế","Chính trị – Xã hội"],"r":[{"c":"#d98a45","name":"Cơ khí hóa","sub":"Hơi nước thay sức người, sức ngựa","ev":["1825","Tuyến đường sắt chạy bằng hơi nước đầu tiên ở Anh"],"f":[["1760 – 1840","Cuối thế kỷ XVIII đến giữa thế kỷ XIX"],["Anh","Cái nôi của công nghiệp hóa"],["Máy hơi nước",["Watt 1769","Máy kéo sợi Jenny","Khung cửi cơ khí"]],["Nhà máy cơ khí","Thủ công chuyển sang máy móc"],["Tư bản tự do cạnh tranh","Anh là công xưởng của thế giới"],["Tư sản và vô sản","Đô thị hóa nhanh, công nhân bị bóc lột nặng"]],"img":[{"w":"Spinning jenny","cap":"Máy kéo sợi Jenny","src":""},{"w":"Watt steam engine","cap":"Máy hơi nước của James Watt","src":""},{"w":"Stephenson's Rocket","cap":"Đầu máy hơi nước Rocket","src":""}]},{"c":"#f0c12e","name":"Điện khí hóa","sub":"Điện năng và dây chuyền hàng loạt","ev":["1913","Ford đưa dây chuyền lắp ráp vào sản xuất ô tô"],"f":[["1870 – 1914","Cuối thế kỷ XIX đến đầu thế kỷ XX"],["Mỹ, Đức","Cùng Anh và Pháp"],["Điện và động cơ đốt trong",["Bóng đèn Edison","Thép Bessemer","Điện thoại"]],["Dây chuyền hàng loạt","Phân công lao động chuyên môn hóa"],["Tư bản độc quyền","Tư bản tài chính, tập đoàn lớn nổi lên"],["Chủ nghĩa đế quốc","Tranh giành thuộc địa, dẫn tới Thế chiến I"]],"img":[{"w":"Incandescent light bulb","cap":"Bóng đèn sợi đốt","src":""},{"w":"Assembly line","cap":"Dây chuyền lắp ráp","src":""},{"w":"Ford Model T","cap":"Ô tô Ford Model T","src":""}]},{"c":"#45aef0","name":"Tự động hóa","sub":"Máy tính và điện tử số","ev":["1969","ARPANET gửi tin nhắn đầu tiên, tiền thân của Internet"],"f":[["1969 – 2010","Từ giữa thế kỷ XX đến đầu thế kỷ XXI"],["Mỹ","Cùng Nhật và Tây Âu"],["Máy tính và Internet",["Bán dẫn, vi xử lý","Robot công nghiệp","PLC"]],["Tự động hóa","Máy điều khiển máy, sản xuất theo chương trình"],["Toàn cầu hóa","Chuỗi giá trị toàn cầu, kinh tế tri thức"],["Chiến tranh Lạnh","Lao động dịch chuyển sang dịch vụ và tri thức"]],"img":[{"w":"ENIAC","cap":"Máy tính điện tử ENIAC","src":""},{"w":"Apple II","cap":"Máy tính cá nhân Apple II","src":""},{"w":"Industrial robot","cap":"Robot công nghiệp","src":""}]},{"c":"#2fd6a5","name":"Số hóa thông minh","sub":"Vật lý, số và sinh học hòa vào nhau","ev":["2022","AI tạo sinh như ChatGPT phổ cập toàn cầu"],"f":[["2011 – nay","Khái niệm Industrie 4.0 ra đời năm 2011"],["Đức","Nơi nêu khái niệm; Mỹ, Trung Quốc cùng dẫn dắt"],["AI, IoT, dữ liệu lớn",["Robot thông minh","In 3D","Điện toán đám mây"]],["Nhà máy thông minh","Hệ thống thực ảo kết nối, tự ra quyết định"],["Kinh tế số","Nền tảng và dữ liệu là tài nguyên mới"],["Cạnh tranh công nghệ","Việc làm thay đổi, đạo đức AI thành vấn đề lớn"]],"img":[{"w":"Humanoid robot","cap":"Robot hình người","src":""},{"w":"3D printing","cap":"Công nghệ in 3D","src":""},{"w":"Unmanned aerial vehicle","cap":"Máy bay không người lái","src":""}]}]}</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 const SRC='<!DOCTYPE html>\n'+document.documentElement.outerHTML, KEY='cmcn3d-v1';
 const $=s=>document.querySelector(s), ORIG=$('#data').textContent;
 let D=JSON.parse(ORIG), cur=0, editing=false, paused=matchMedia('(prefers-reduced-motion:reduce)').matches;
-try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.r&&s.r.length===4)D=s}catch(e){}
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.r&&s.r.length===4)D=s;D.r.forEach((r,i)=>r.img=r.img||JSON.parse(ORIG).r[i].img)}catch(e){}
 
 const el=(tag,key,parent,cls)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(key){e.dataset.k=key}parent.appendChild(e);return e};
 const path=k=>{const p=k.split('.'),last=p.pop();return[p.reduce((o,x)=>o[x],D),last]};
@@ -90,7 +87,24 @@ function render(){
   d.f.forEach((f,j)=>{const c=el('article',null,g,'card');el('h3','labels.'+j,c);el('strong',b+'.f.'+j+'.0',c);
     if(Array.isArray(f[1])){const w=el('div',null,c,'chips');f[1].forEach((x,n)=>el('span',b+'.f.'+j+'.1.'+n,w))}
     else el('p',b+'.f.'+j+'.1',c,'mute')});
+  photos(d,b);
+  flags(g.children[1]);
   fill();
+}
+const FLAGS=[[['gb','Anh']],[['us','Mỹ'],['de','Đức'],['gb','Anh'],['fr','Pháp']],[['us','Mỹ'],['jp','Nhật Bản']],[['de','Đức'],['us','Mỹ'],['cn','Trung Quốc']]];
+function flags(card){const w=el('div',null,card,'flags');FLAGS[cur].forEach(([code,name])=>{const fig=el('figure',null,w),img=el('img',null,fig);img.src='https://flagcdn.com/w160/'+code+'.png';img.alt='Quốc kỳ '+name;el('figcaption',null,fig).textContent=name})}
+const cache={};
+function photos(d,b){
+  const box=$('#photos');box.innerHTML='';
+  d.img.forEach((p,n)=>{const fig=el('figure',null,box),img=el('img',null,fig),cap=el('figcaption',null,fig);
+    img.alt=p.cap;el('span',b+'.img.'+n+'.cap',cap);
+    const a=el('a',null,cap);a.textContent='Nguồn: Wikipedia';a.target='_blank';a.rel='noopener';a.href='https://en.wikipedia.org/wiki/'+encodeURIComponent(p.w);
+    if(p.src){img.src=p.src;a.remove()}
+    else (cache[p.w]=cache[p.w]||fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(p.w)).then(r=>r.json()).then(j=>j.thumbnail.source))
+      .then(u=>img.src=u).catch(()=>{delete cache[p.w];img.alt='Chưa tải được ảnh: '+p.cap});
+    if(editing){const pick=el('input',null,fig);pick.type='file';pick.accept='image/*';pick.setAttribute('aria-label','Đổi ảnh '+p.cap);
+      pick.onchange=()=>{const file=pick.files[0];if(!file)return;const t=new Image();t.onload=()=>{const k=Math.min(1,900/t.width),c=document.createElement('canvas');c.width=t.width*k;c.height=t.height*k;c.getContext('2d').drawImage(t,0,0,c.width,c.height);p.src=c.toDataURL('image/jpeg',.82);URL.revokeObjectURL(t.src);render();persist()};t.src=URL.createObjectURL(file)}}
+  });
 }
 function go(i){cur=i;render();build(i)}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(D));$('#status').textContent='Đã lưu trên trình duyệt này.'}catch(e){$('#status').textContent='Trình duyệt không cho lưu. Hãy bấm “Tải bản đã sửa”.'}}
