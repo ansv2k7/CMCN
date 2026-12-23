@@ -88,11 +88,8 @@ function render(){
     if(Array.isArray(f[1])){const w=el('div',null,c,'chips');f[1].forEach((x,n)=>el('span',b+'.f.'+j+'.1.'+n,w))}
     else el('p',b+'.f.'+j+'.1',c,'mute')});
   photos(d,b);
-  flags(g.children[1]);
   fill();
 }
-const FLAGS=[[['gb','Anh']],[['us','Mỹ'],['de','Đức'],['gb','Anh'],['fr','Pháp']],[['us','Mỹ'],['jp','Nhật Bản']],[['de','Đức'],['us','Mỹ'],['cn','Trung Quốc']]];
-function flags(card){const w=el('div',null,card,'flags');FLAGS[cur].forEach(([code,name])=>{const fig=el('figure',null,w),img=el('img',null,fig);img.src='https://flagcdn.com/w160/'+code+'.png';img.alt='Quốc kỳ '+name;el('figcaption',null,fig).textContent=name})}
 const cache={};
 function photos(d,b){
   const box=$('#photos');box.innerHTML='';
